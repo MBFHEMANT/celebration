@@ -790,7 +790,7 @@ replayBtn.addEventListener('click', () => {
   document.getElementById('intro-copy').classList.remove('hidden');
 });
 
-// The Back control returns to the opening scene without leaving the website.
+// The Back control opens the bridge page.
 document.getElementById('back-btn').addEventListener('click', () => {
-  replayBtn.click();
+  window.location.href = 'https://mbfhemant.github.io/bdwk/links.html';
 });
