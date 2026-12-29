@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050817">
+  <meta name="description" content="A little birthday celebration made with love for Khyati.">
+  <title>Happy Birthday, Khyati ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bg-music" src="music.mp3" loop preload="auto"></audio>
+
+  <!-- Hanging Disco Light Assembly -->
+  <div id="disco-container" aria-hidden="true">
+    <div class="disco-cord"></div>
+    <div class="disco-ball"><span class="disco-core"></span></div>
+    <div class="light-beams"></div>
+    <div class="disco-floor-glow"></div>
+  </div>
+
+  <!-- Cinematic Blast Shockwave Flash -->
+  <div id="blast-flash"></div>
+
+  <!-- Confetti & Spark Canvas -->
+  <canvas id="fx-canvas"></canvas>
+
+  <!-- 70 Falling Photos Stage -->
+  <div id="photo-stage"></div>
+
+  <!-- Full-size photo viewer -->
+  <div id="photo-lightbox" class="photo-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close photo">×</button>
+    <img id="lightbox-image" src="" alt="Expanded birthday memory">
+    <p class="lightbox-caption">A little memory to keep <span aria-hidden="true">♥</span></p>
+  </div>
+
+  <!-- Countdown Banner -->
+  <div id="wait-banner" aria-live="polite"></div>
+
+  <!-- Center Progressive Button -->
+  <div id="center-ui">
+    <div class="intro-copy" id="intro-copy">A little surprise is waiting for you</div>
+    <button id="action-btn" type="button">lights? <span class="button-spark" aria-hidden="true">✦</span></button>
+    <div class="interaction-hint" id="interaction-hint">tap to begin the magic</div>
+  </div>
+
+  <!-- Final Replay & Back Controls -->
+  <div id="end-controls">
+    <button class="ctrl-btn" id="replay-btn" type="button">Replay Everything</button>
+    <button class="ctrl-btn" id="back-btn" type="button">Back to beginning</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
